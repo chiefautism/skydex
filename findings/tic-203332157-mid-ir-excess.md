@@ -16,6 +16,8 @@ discovered_date: "2026-12-13"
 viewer: data-plot
 
 images:
+  cutout: "findings/assets/tic-203332157-mid-ir-excess/ls_dr10.jpg"
+  cutout_label: "DESI Legacy Survey DR10 · optical (33.5\" FOV, N up, E left)"
   cutouts:
     - src: "findings/assets/tic-203332157-mid-ir-excess/ls_dr10.jpg"
       label: "DESI Legacy Survey DR10 · optical (33.5\" FOV, N up, E left)"
@@ -67,7 +69,8 @@ viewer_data:
     y_label: "Flux Density F_nu (mJy)"
     x_log: true
     series:
-      - name: "Measured 2MASS + AllWISE"
+      - label: "Measured 2MASS + AllWISE"
+        color: "#e05a2b"
         points:
           - [1.235, 90.26]
           - [1.662, 103.52]
@@ -76,7 +79,8 @@ viewer_data:
           - [4.6028, 21.29]
           - [11.5608, 15.29]
           - [22.0883, 23.90]
-      - name: "Expected K6V Photosphere"
+      - label: "Expected K6V Photosphere"
+        color: "#4a90d9"
         points:
           - [3.3526, 37.76]
           - [4.6028, 21.29]
@@ -180,3 +184,4 @@ python3 findings/code/tic-203332157-mid-ir-excess/reproduce.py
 ## Corrections
 
 * 2026-12-13: Initial submission.
+* 2026-12-13: Added explicit primary `images.cutout` and `series.label` fields so cutouts and SED legend render cleanly on the card.
