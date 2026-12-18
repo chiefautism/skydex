@@ -8,8 +8,8 @@ Step 2: Deep El-Badry physics & multi-archive check for Gaia DR4 312367065858785
 import csv, io, json, math, os, statistics, urllib.parse, urllib.request
 import numpy as np
 
-ART = "/Users/adaboost/.gemini/antigravity/brain/cff94875-a38b-4533-b0e5-95871efb5f9b"
-OUT_DIR = "/Volumes/T7 Shield/astronomy/dyson-swarm-hunt/runs/hunt_dr4_compact"
+ART = "."
+OUT_DIR = "."
 
 SID = "312367065858785024"
 RA, DEC = 12.317617152950927, 30.383847364206513
